@@ -108,7 +108,7 @@ export default function render(ctx) {
         </figure>`})}
 
       ${section({id:'rokt-review',title:'Two paths to a shared view of churn risk.',body:`
-        <div class="case-prose"><p>I designed the final flow around two audiences: account managers who supply relationship context, and decision makers who need a timely view of client risk. Prefilled records keep manual input focused on validation and additional context, helping signals reach the people planning a retention response with less effort from account managers.</p><p>The queue makes reviews easy to find; the dashboard connects account-level detail with portfolio and competitor patterns. Managers can revisit submitted information to add context as the client relationship evolves.</p></div>
+        <div class="case-prose"><p>I designed the final user flow of the centralized dashboard around two audiences: account managers who supply relationship context, and decision makers who need a timely view of client risk. Prefilled records keep manual input focused on validation and additional context, helping signals reach the people planning a retention response with less effort from account managers.</p><p>The queue makes reviews easy to find; the dashboard connects account-level detail with portfolio and competitor patterns. Managers can revisit submitted information to add context as the client relationship evolves.</p></div>
         ${walkthrough}`})}
 
       ${section({id:'rokt-testing',title:'Testing made context the next priority.',body:`
