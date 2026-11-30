@@ -112,24 +112,24 @@ export default function render(ctx) {
         ${walkthrough}`})}
 
       ${section({id:'rokt-testing',title:'Testing made context the next priority.',body:`
-        <div class="case-prose"><p>I gathered feedback on the dashboard and data quality from 7 account managers and 3 team leads through live usability testing sessions. Participants found the dashboard intuitive and informative, but their feedback highlighted two needs: clearer evidence behind each signal and a better distinction between a competitor mention and active switching intent.</p></div>
-        <div class="rokt-reflections rokt-feedback">
-          <div><h3>Show why a signal was flagged.</h3><p>Reviewers needed more source context to judge relevance and check the AI summary against the original conversation.</p></div>
-          <div><h3>Separate a mention from switching intent.</h3><p>Neutral and historical mentions needed to be distinguished from signals of active churn risk.</p></div>
-        </div>
-        <div class="rokt-iteration-layout">
-          <div class="rokt-iteration-copy"><h3>Refining what counts as a churn signal.</h3><p>I refined the Gong AI tracker prompts through multiple working sessions, defining the <strong>last 180 days</strong> as the window for active churn risk. Account managers contributed edge cases from client calls to help capture nuanced competitor mentions and scope the prompts to weed out false positives.</p>
-            <div class="rokt-source-context"><h3>A direct route back to the source.</h3><p>I added a button in the review form linking to the Gong call recording that triggered it. Reviewers can access the original call excerpts when they want to check the AI summary’s reliability.</p><ol aria-label="Source verification path"><li>Review form</li><li>Source Gong recording</li><li>Original call context</li></ol></div>
+        <p class="rokt-research-methods rokt-testing-methods" aria-label="Testing participants and method"><strong>5 team leads</strong><strong>11 account managers</strong><span>Live usability sessions · Dashboard + data quality</span></p>
+        <div class="case-prose"><p>Participants found the dashboard intuitive and informative. Two changes would make the data easier to trust.</p></div>
+        <div class="rokt-testing-pairs">
+          <div class="rokt-testing-heading" aria-hidden="true"><span>Feedback</span><span></span><span>What I Changed</span></div>
+          <div class="rokt-testing-pair" role="group" aria-labelledby="rokt-feedback-source">
+            <div class="rokt-testing-feedback"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5"/></svg><span class="rokt-testing-label">Source Context</span><h3 id="rokt-feedback-source">Reviewers needed the original call context.</h3><p>They wanted to check the AI summary against the source before judging a signal’s relevance.</p></div>
+            <span class="rokt-testing-arrow" aria-hidden="true">→</span>
+            <div class="rokt-testing-change"><span class="rokt-testing-label rokt-testing-mobile-label">What I Changed</span><h3>Link each signal to its source.</h3><p>Added a direct link to the triggering Gong recording so managers can verify the AI summary.</p>
+              ${media({src:'/assets/rokt-review-recording-context.png',alt:'Account Information section showing the Gong Call Recording button above the account name, account manager, client call date, and recording reference fields.',width:1482,height:328,className:'rokt-testing-recording'})}
+            </div>
           </div>
-          <figure class="rokt-scope" aria-labelledby="rokt-scope-caption">
-            <figcaption id="rokt-scope-caption">Refining the Gong AI trackers</figcaption>
-            <ol>
-              <li><span>Starting scope</span><strong>Competitor mentions</strong></li>
-              <li><span>Time window</span><strong>Last 180 days</strong></li>
-              <li><span>Context</span><strong>Client nuance + AM edge cases</strong></li>
-              <li><span>Relevance</span><strong>Filter false positives</strong></li>
-            </ol>
-          </figure>
+          <div class="rokt-testing-pair" role="group" aria-labelledby="rokt-feedback-intent">
+            <div class="rokt-testing-feedback"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M4 5h16M7 12h10m-7 7h4"/></svg><span class="rokt-testing-label">Switching Intent</span><h3 id="rokt-feedback-intent">Competitor mentions weren’t always churn risks.</h3><p>Neutral or historical references could be mistaken for active switching intent and trigger the workflow for false positives.</p></div>
+            <span class="rokt-testing-arrow" aria-hidden="true">→</span>
+            <div class="rokt-testing-change"><span class="rokt-testing-label rokt-testing-mobile-label">What I Changed</span><h3>Refine the Gong AI trackers.</h3><p>In working sessions, I used account-manager edge cases to capture nuanced mentions and filter false positives.</p>
+              <figure class="rokt-scope" aria-label="Refining the Gong AI trackers"><ol><li><span>Starting scope</span><strong>Competitor mentions</strong></li><li><span>Time window</span><strong>Last 180 days</strong></li><li><span>Context</span><strong>Client nuance + AM edge cases</strong></li><li><span>Relevance</span><strong>Filter false positives</strong></li></ol></figure>
+            </div>
+          </div>
         </div>`})}
 
       ${section({id:'rokt-dashboard',title:'One workspace for signals, review, and retention planning.',body:`

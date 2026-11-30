@@ -1,4 +1,24 @@
 /* Rokt-specific presentation. */
+.rokt-story .rokt-testing-methods>span{font-size:12px;font-weight:400;color:var(--muted);align-self:center}
+.rokt-story .rokt-testing-pairs{margin-top:26px}
+.rokt-story .rokt-testing-heading,.rokt-story .rokt-testing-pair{display:grid;grid-template-columns:minmax(0,1fr) 40px minmax(0,1.25fr)}
+.rokt-story .rokt-testing-heading{padding-bottom:12px;border-bottom:1px solid var(--border);font-size:11px;line-height:1.6;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--deep)}
+.rokt-story .rokt-testing-pair{align-items:start;padding:24px 0;border-bottom:1px solid var(--border)}
+.rokt-story .rokt-testing-pair:last-child{border-bottom:0;padding-bottom:0}
+.rokt-story .rokt-testing-feedback{padding:5px 8px 0 0;min-width:0}
+.rokt-story .rokt-testing-feedback>svg{display:block;width:24px;height:24px;color:var(--deep);margin-bottom:14px}
+.rokt-story .rokt-testing-label{display:block;font-size:11px;font-weight:700;line-height:1.6;letter-spacing:.1em;text-transform:uppercase;color:var(--deep);margin-bottom:9px}
+.rokt-story .rokt-testing-pair h3{font-size:18px;line-height:1.45;letter-spacing:-.02em;font-weight:650;margin:0 0 10px}
+.rokt-story .rokt-testing-pair p{font-size:14px;line-height:1.8;margin:0}
+.rokt-story .rokt-testing-arrow{font-size:23px;text-align:center;padding-top:25px;color:var(--deep)}
+.rokt-story .rokt-testing-change{padding:20px;background:var(--wash);border-radius:16px;min-width:0}
+.rokt-story .rokt-testing-change h3{font-size:17px}
+.rokt-story .rokt-testing-recording{margin:18px 0 0}
+.rokt-story .rokt-testing-recording .inspect-link{background:white;border:1px solid var(--border);border-radius:10px}
+.rokt-story .rokt-testing-recording img{width:100%;height:auto}
+.rokt-story .rokt-testing-change .rokt-scope{margin:18px 0 0;padding:0;background:transparent}
+.rokt-story .rokt-testing-mobile-label{display:none}
+@media(max-width:767px){.rokt-story .rokt-testing-heading{display:none}.rokt-story .rokt-testing-pair{grid-template-columns:minmax(0,1fr);gap:16px}.rokt-story .rokt-testing-arrow{padding:0;width:24px;line-height:1;transform:rotate(90deg)}.rokt-story .rokt-testing-mobile-label{display:block}}
 .rokt-story .rokt-research-methods{display:flex;flex-wrap:wrap;gap:10px 24px;border-bottom:1px solid var(--border);padding:0 0 19px;margin:30px 0 22px;color:var(--deep);font-size:14px;font-weight:650;max-width:none}
 .rokt-story .rokt-research-pairs{margin-top:28px}
 .rokt-story .rokt-pairs-heading,.rokt-story .rokt-research-pair{display:grid;grid-template-columns:minmax(0,1fr) 48px minmax(0,1.18fr)}
