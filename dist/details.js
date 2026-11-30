@@ -61,7 +61,9 @@ if (viewer && typeof viewer.showModal === 'function') {
     image.src = link.href;
     image.alt = sourceImage.alt;
     viewer.querySelector('.viewer-original').href = link.href;
-    viewer.querySelector('.viewer-caption').textContent = link.closest('figure').querySelector('figcaption')?.textContent || sourceImage.alt;
+    const caption = viewer.querySelector('.viewer-caption');
+    caption.textContent = link.closest('#rokt-demo') ? '' : link.closest('figure').querySelector('figcaption')?.textContent || sourceImage.alt;
+    caption.hidden = !caption.textContent;
     setZoom(false);
     viewer.showModal();
     viewer.querySelector('.viewer-close').focus();

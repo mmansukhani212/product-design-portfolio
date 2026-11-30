@@ -134,7 +134,7 @@ export default function render(ctx) {
 
       ${section({id:'rokt-dashboard',title:'One workspace for signals, review, and retention planning.',body:`
         <div class="case-prose"><p>The platform brings AI-detected competitor and churn signals into one shared workspace, with account-manager review, real-time updates, and visible review status. Account managers validate prefilled records and add relationship context. Decision makers use the overview, searchable intelligence, and filters to prioritize at-risk accounts, compare competitor patterns, and investigate the evidence behind each signal before forming a retention plan.</p></div>
-        <ol class="rokt-demo-path"><li><strong>AM Review Queue</strong><span>Validate the signals</span></li><li><strong>At-Risk Accounts</strong><span>Prioritize a response</span></li><li><strong>Competitor Insights</strong><span>Understand the patterns</span></li></ol>
+        <ol class="rokt-demo-path"><li><strong>Overview</strong><span>Monitor portfolio risk</span></li><li><strong>Intelligence Dashboard</strong><span>Search and filter signals</span></li><li><strong>At-Risk Accounts</strong><span>Prioritize a response</span></li><li><strong>Competitor Insights</strong><span>Understand the patterns</span></li><li><strong>AM Review Queue</strong><span>Validate the signals</span></li></ol>
         ${preview({id:'rokt-demo',title:'Try the demo here',src:demoUrl,externalUrl:demoUrl,image:'/assets/rokt-final-review-queue.webp',alt:'Static fallback of the fictional-data AM queue with deadlines, remaining time, review status and three-day submission policy.',width:1470,height:919,loadLabel:'Load Dashboard Demo'})}`})}
 
       ${section({id:'rokt-impact',title:'Less reporting effort. Faster retention planning.',body:`
@@ -143,8 +143,8 @@ export default function render(ctx) {
 
       ${section({id:'rokt-reflection',title:'Two lessons I’ll take forward.',body:`
         <div class="rokt-reflections">
-          <div><h3>The best UX improvements aren't always new interfaces.</h3><p>This project challenged me to think beyond screens and interactions. The core problem wasn't a poorly designed interface, but a fragmented process across multiple tools. I learned that meaningful UX improvements sometimes come from redesigning the underlying workflow rather than introducing another standalone product.</p></div>
-          <div><h3>Automation should reduce effort, not eliminate human judgment.</h3><p>Automating competitive intelligence taught me the importance of balancing efficiency with trust. While AI helped identify and capture signals at scale, preserving human validation ensured that insights remained reliable and actionable. I learned to design systems that use automation without losing the contextual understanding people bring to decision-making.</p></div>
+          <div><h3>The best UX improvements aren't always new interfaces.</h3><p>Connecting fragmented tools taught me that meaningful UX improvements can come from redesigning workflows, without adding another interface.</p></div>
+          <div><h3>Automation should reduce effort, not eliminate human judgment.</h3><p>AI can capture signals at scale, but human validation adds the context that makes insights trustworthy and actionable.</p></div>
         </div>`})}
 
       </div>
