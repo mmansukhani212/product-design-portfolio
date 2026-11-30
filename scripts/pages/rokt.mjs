@@ -70,8 +70,8 @@ export default function render(ctx) {
         <figure class="rokt-before-map">
           <ol>
             <li><span>01 · Recorded</span><strong>Client conversation in Gong</strong><p>Competitor mentions and churn signals raised by clients are recorded in Gong calls.</p></li>
-            <li class="rokt-friction"><span>02 · Relayed manually</span><strong>Google Chat or a personal spreadsheet</strong><p>Account managers must notice, interpret, and manually report them in time.</p></li>
-            <li><span>03 · Reassembled</span><strong>Retention stakeholders piece it together</strong><p>Scattered records leave signals unseen and delay responses to clients.</p></li>
+            <li class="rokt-friction"><span>02 · Relayed manually</span><strong>Google Chat/Spreadsheet</strong><p>Account managers must notice, interpret, and manually report them in time.</p></li>
+            <li><span>03 · Reassembled</span><strong>Stakeholders piece it together</strong><p>Scattered records leave signals unseen and delay responses to clients.</p></li>
           </ol>
         </figure>
         <p class="rokt-hmw"><span>How might we</span> capture important churn signals and make them accessible to the right stakeholders in time for informed retention decisions?</p>`})}
@@ -98,12 +98,12 @@ export default function render(ctx) {
           </div>
         </div>`})}
 
-      ${section({id:'rokt-workflow',title:'Automate the handoff. Keep human review explicit.',body:`
-        <div class="case-prose"><p>The workflow links detection to a prepared questionnaire, gives the relevant account manager three days to review, and syncs the collected information in real time. Automatic submission keeps information moving, helping decision makers form a retention plan in time.</p></div>
+      ${section({id:'rokt-workflow',title:'Automate the reporting process, with room for human review',body:`
+        <div class="case-prose"><p>The workflow prepopulates a HubSpot questionnaire with detected competitor mentions and churn signals from client calls, gives the relevant account manager three days to review, and syncs the collected information in real time. Automatic submission keeps information moving, helping decision makers form a retention plan in time.</p></div>
         <figure class="rokt-system-map" aria-label="Reconstructed detection, review and reporting workflow">
           <ol class="rokt-pipeline"><li><span>01</span><strong>AI trackers</strong><p>Flag competitor and churn mentions in Gong.</p></li><li><span>02</span><strong>n8n → HubSpot</strong><p>Send a prefilled questionnaire to the relevant manager.</p></li></ol>
           <div class="rokt-review-gate"><span>03 · Three-day review window</span><strong>Account manager reviews the prepared record</strong></div>
-          <div class="rokt-branches"><div><span>Manager responds</span><strong>Reviewed information proceeds</strong><p>Human context accompanies the detected signal.</p></div><div><span>No action by deadline</span><strong>Original details submit automatically</strong><p>Managers can update the information after submission.</p></div></div>
+          <div class="rokt-branches"><div><span>Manager responds</span><strong>Reviewed information proceeds</strong><p>Human context accompanies the detected signal.</p></div><div><span>No action by deadline</span><strong>AI summarized details submit automatically</strong><p>Managers can update the information after submission.</p></div></div>
           <div class="rokt-converge"><span>04 · Real-time sync</span><strong>Company-wide dashboard</strong><p>A shared starting point for retention planning.</p></div>
         </figure>`})}
 
