@@ -77,12 +77,26 @@ export default function render(ctx) {
         <p class="rokt-hmw"><span>How might we</span> capture important churn signals and make them accessible to the right stakeholders in time for informed retention decisions?</p>`})}
 
       ${section({id:'rokt-evidence',title:'Manual reporting was the bottleneck.',body:`
-        <div class="case-prose"><p>I interviewed 6+ team leads to understand where the competitive-intelligence process broke down. Account managers had limited time for manual reporting, and flagging potential churn was not consistently prioritized. Team leads received scattered updates across disconnected channels, sometimes too late to plan a response.</p><p>Across UX/UI, research, automation, and CRM integration, I focused on reducing that reporting burden: capture signals early, sync them automatically to a shared dashboard, and give account managers an easy way to review the information and add context.</p></div>
-        <div class="rokt-table-wrap" role="region" aria-label="Research insights and design responses; scroll on small screens" tabindex="0"><table class="rokt-evidence"><caption>Research insights → design direction</caption><thead><tr><th scope="col">What was happening</th><th scope="col">What the design needed to do</th></tr></thead><tbody>
-          <tr><td>Manual reporting competed with account managers’ other priorities.</td><td>Prepare the record automatically, so managers can review and enrich it instead of starting from scratch.</td></tr>
-          <tr><td>Signals arrived across Google Chat and personal spreadsheets.</td><td>Sync signals in real time to one dashboard accessible to all relevant stakeholders.</td></tr>
-          <tr><td>In the manual process, a form cannot submit without account-manager input.</td><td>Give managers three days to validate and add context. Then automatically submit unactioned records, keeping review status visible so stakeholders can distinguish them from reviewed information.</td></tr>
-        </tbody></table></div>`})}
+        <p class="rokt-research-methods" aria-label="Research methods"><strong>8 team lead interviews</strong><strong>15 account manager interviews</strong></p>
+        <div class="case-prose"><p>I examined reporting bottlenecks and what teams needed to act on churn signals.</p></div>
+        <div class="rokt-research-pairs">
+          <div class="rokt-pairs-heading" aria-hidden="true"><span>Research Insight</span><span></span><span>Design Implication</span></div>
+          <div class="rokt-research-pair" role="group" aria-labelledby="rokt-insight-effort">
+            <div class="rokt-research-finding"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="4" width="14" height="17" rx="2"/><rect x="9" y="2" width="6" height="4" rx="1" fill="white"/><path d="M9 11h6m-6 4h6"/></svg><div><span class="rokt-pair-mobile-label">Research Insight</span><h3 id="rokt-insight-effort">Less time to report</h3><p>Manual reporting competed with account managers’ other priorities.</p></div></div>
+            <span class="rokt-pair-arrow" aria-hidden="true">→</span>
+            <div class="rokt-research-response"><span class="rokt-pair-mobile-label">Design Implication</span><ul class="rokt-research-goals" aria-label="Design goals"><li>Lower Effort</li><li>Human Context</li></ul><p>Minimize reporting effort while letting managers validate signals and add context.</p></div>
+          </div>
+          <div class="rokt-research-pair" role="group" aria-labelledby="rokt-insight-fragments">
+            <div class="rokt-research-finding"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M14 14H6l-4 4V4a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v6M8 18h10l4 4V10a2 2 0 0 0-2-2"/></svg><div><span class="rokt-pair-mobile-label">Research Insight</span><h3 id="rokt-insight-fragments">Information in fragments</h3><p>Signals arrived across Google Chat and personal spreadsheets.</p></div></div>
+            <span class="rokt-pair-arrow" aria-hidden="true">→</span>
+            <div class="rokt-research-response"><span class="rokt-pair-mobile-label">Design Implication</span><ul class="rokt-research-goals" aria-label="Design goals"><li>Timely Access</li><li>Shared Visibility</li></ul><p>Give stakeholders timely access to a shared view of competitor mentions and churn risk.</p></div>
+          </div>
+          <div class="rokt-research-pair" role="group" aria-labelledby="rokt-insight-handoff">
+            <div class="rokt-research-finding"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5h4"/></svg><div><span class="rokt-pair-mobile-label">Research Insight</span><h3 id="rokt-insight-handoff">A handoff that could stall</h3><p>In the manual process, a form cannot submit without account-manager input.</p></div></div>
+            <span class="rokt-pair-arrow" aria-hidden="true">→</span>
+            <div class="rokt-research-response"><span class="rokt-pair-mobile-label">Design Implication</span><ul class="rokt-research-goals" aria-label="Design goals"><li>Continuity</li><li>Clear Status</li></ul><p>Keep signals moving when managers are unavailable, with validation status clearly visible.</p></div>
+          </div>
+        </div>`})}
 
       ${section({id:'rokt-workflow',title:'Automate the handoff. Keep human review explicit.',body:`
         <div class="case-prose"><p>The workflow links detection to a prepared questionnaire, gives the relevant account manager three days to review, and syncs the collected information in real time. Automatic submission keeps information moving, helping decision makers form a retention plan in time.</p></div>
