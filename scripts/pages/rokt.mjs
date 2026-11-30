@@ -41,7 +41,7 @@ export default function render(ctx) {
     ${productLink('https://mmansukhani212.github.io/rokt-competitive-intelligence-dashboard/', 'Open Dashboard Demo')}
 
     ${overview({
-      summary: '<p>Competitor and churn signals from client calls were scattered across Google Chat and personal spreadsheets, leaving gaps in the information available for retention planning.</p><p>I designed a connected workflow: AI flags mentions, n8n prepares a HubSpot questionnaire, and account managers have three days to review it before submission. Real-time dashboard syncing gives stakeholders a shared view while distinguishing reviewed records from automatic submissions.</p>',
+      summary: '<p>Competitor mentions and churn signals from client calls were scattered across Google Chat and personal spreadsheets, leaving gaps in the information available for retention planning.</p><p>I designed a connected workflow: Gong AI Agent flags mentions, an automated n8n workflow sends a pre-filled HubSpot questionnaire, and account managers have three days to review it before auto-submission. Real-time dashboard syncing gives stakeholders a shared view while distinguishing reviewed records from automatic submissions.</p>',
       metadata: [
         ['My role', 'Lead UX Engineer'],
         ['Design scope', 'End-to-end UX/UI, user research, AI workflow automation, CRM integration'],
@@ -49,7 +49,7 @@ export default function render(ctx) {
         ['Team', 'GTM sales representatives, developers, and the finance team'],
         ['Duration', 'July–September 2026']
       ],
-      outcome: {title: '83% reported increase in response rate', body: 'An increase in the existing churn-risk response rate, reported from the project. Automated collection and real-time shared reporting gave retention stakeholders a centralized basis for action.'}
+      outcome: {title: '83% reported increase in response rate', body: 'An increase in the existing churn-risk response rate, reported from the new system. Automated competitive insights and real-time shared reporting gave retention stakeholders a centralized basis for action.'}
     })}
 
     <div class="case-reading-layout">
@@ -65,13 +65,13 @@ export default function render(ctx) {
       ])}
       <div class="case-reading-content rokt-story">
 
-      ${section({id:'rokt-problem',title:'A signal could be recorded and still disappear.',body:`
+      ${section({id:'rokt-problem',title:'Churn signals were being recorded but not reported in time.',body:`
         <div class="case-prose"><p>Gong recorded client calls, but competitor and churn mentions reached retention decision-makers only when an account manager passed them on. Updates arrived through Google Chat and personal spreadsheets, leaving stakeholders without a shared view of what had been heard or needed attention. Important signals could slip through the cracks or reach the right people too late to act.</p></div>
         <figure class="rokt-before-map">
           <ol>
-            <li><span>01 · Recorded</span><strong>Client conversation in Gong</strong><p>The signal exists inside a call.</p></li>
-            <li class="rokt-friction"><span>02 · Relayed manually</span><strong>Google Chat or a personal spreadsheet</strong><p>Someone must notice, interpret, and report it.</p></li>
-            <li><span>03 · Reassembled</span><strong>Retention stakeholders piece it together</strong><p>Scattered records can leave signals unseen.</p></li>
+            <li><span>01 · Recorded</span><strong>Client conversation in Gong</strong><p>Competitor mentions and churn signals raised by clients are recorded in Gong calls.</p></li>
+            <li class="rokt-friction"><span>02 · Relayed manually</span><strong>Google Chat or a personal spreadsheet</strong><p>Account managers must notice, interpret, and manually report them in time.</p></li>
+            <li><span>03 · Reassembled</span><strong>Retention stakeholders piece it together</strong><p>Scattered records leave signals unseen and delay responses to clients.</p></li>
           </ol>
         </figure>
         <p class="rokt-hmw"><span>How might we</span> capture important churn signals and make them accessible to the right stakeholders in time for informed retention decisions?</p>`})}
