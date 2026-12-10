@@ -52,8 +52,8 @@ export async function checkSite(root, base = '') {
       for (const match of css.matchAll(/url\(["']?([^"')]+)["']?\)/g)) await resolveLocal(match[1], file);
     }
   }
-  for (const route of ['', 'about', 'work/rokt-competitive-intelligence', 'work/block-party', 'work/iheartmedia']) {
+  for (const route of ['', 'play', 'about', 'work/rokt-competitive-intelligence', 'work/block-party', 'work/iheartmedia']) {
     await stat(path.join(root, route, 'index.html'));
   }
-  console.log(`Validated five routes and ${checked} local links/assets/anchors.`);
+  console.log(`Validated six routes and ${checked} local links/assets/anchors.`);
 }

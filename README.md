@@ -1,6 +1,6 @@
 # Monisha Mansukhani — product design portfolio
 
-A lightweight, static portfolio with Home, About, and three case studies. Built with HTML, CSS, and a small amount of JavaScript. No runtime dependencies or installation step.
+A lightweight, static portfolio with Home, Play, About, and three case studies. Built with HTML, CSS, and a small amount of JavaScript. No runtime dependencies or installation step.
 
 ## Local preview
 
@@ -23,7 +23,8 @@ The approved palette uses resume blue `#1c4587`, a white page background, pale b
 - `scripts/pages/`: Rokt, Block Party, iHeartMedia, and About compositions.
 - `scripts/page-tools.mjs`: shared editorial sections, images, previews, and next-project navigation.
 - `scripts/render.mjs`: Home, navigation, footer, and HTML generation.
-- `dist/*.css`: shared and page-specific styling.
+- `dist/*.css`: shared and page-specific styling. `landing.css` controls the approved Home composition.
+- `dist/landing.js`: lightweight pointer-responsive bubble renderer; no external accounts or dependencies.
 - `dist/navigation.js` and `dist/details.js`: mobile navigation, image inspection, and opt-in demo loading.
 - `dist/assets/`: self-hosted project media, portrait, font/license, and resume.
 
@@ -33,7 +34,7 @@ Run `npm run render` after editing copy or templates. Static CSS, JavaScript, an
 
 The workflow in `.github/workflows/pages.yml` builds and checks the portfolio, uploads `_site/`, and deploys with GitHub Pages. It runs on pushes to `main` and supports manual runs from Actions. Repository Settings → Pages must use **GitHub Actions** as the publishing source.
 
-The build uses the base path reported by GitHub Pages, so navigation, nested routes, CSS, fonts, images, and the resume work under the project URL. No custom domain or DNS changes are configured.
+The build uses the base path reported by GitHub Pages, so navigation, nested routes, CSS, fonts, images, and the resume work under the project URL. The custom domain is monishamansukhani.com; keep its existing DNS and Pages configuration.
 
 To check a project-path build locally:
 
@@ -47,7 +48,7 @@ For a root-domain build:
 npm run build:pages
 ```
 
-The build validates all five routes, local links, assets, and section anchors. It creates a standalone `_site/` artifact while preserving the root-path local preview in `dist/`. GitHub Pages serves the actual nested HTML directories; no SPA redirect is required.
+The build validates all six routes, local links, assets, and section anchors. It creates a standalone `_site/` artifact while preserving the root-path local preview in `dist/`. GitHub Pages serves the actual nested HTML directories; no SPA redirect is required.
 
 ## Project sources and previews
 
