@@ -10,10 +10,10 @@ export const socialRegions = [
 export default function renderSocialCollage() {
   return `<section class="play-section social-collage-section" id="social-media-content" aria-labelledby="social-media-content-title">
     <div class="play-section-heading"><h2 id="social-media-content-title">Social Media Content</h2></div>
-    <div class="social-collage-grid">${socialRegions.map(({ x, y, width, height, alt }) => `
+    <div class="social-collage-grid">${socialRegions.map(({ x, y, width, height, alt }, index) => `${index === 3 ? '<div class="gallery-shadow">' : ''}
       <button type="button" class="social-collage-post gallery-trigger" data-gallery="social" data-crop="${x},${y},${width},${height},6640,4400" aria-haspopup="dialog" aria-controls="gallery-modal" aria-label="Open artwork: ${alt}" style="--social-image-width:${6640 / width * 100}%;--social-image-left:${-x / width * 100}%;--social-image-top:${-y / height * 100}%">
         <img src="/assets/play/social-media-collage.webp" width="3320" height="2200" alt="${alt}" loading="lazy" decoding="async">
-      </button>`).join('')}
+      </button>${index === 3 ? '</div>' : ''}`).join('')}
     </div>
   </section>`;
 }

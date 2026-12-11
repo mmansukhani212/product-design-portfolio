@@ -6,9 +6,9 @@ export const COLLAGE_REGIONS = [
     alt: 'Architectural perspective section showing three floors, a central staircase, planting, living spaces and a lower parking level.' },
   { id: 'annotated-section', x: 119, y: 3140, width: 3849, height: 2615, displayWidth: 3929, displayHeight: 2628,
     alt: 'Architectural section board with material and interior photographs, dimensioned floor levels, an exterior planter detail and original annotations.' },
-  { id: 'technical-section', x: 4356, y: 61, width: 2136, height: 1776,
+  { id: 'technical-section', x: 4368, y: 73, width: 2113, height: 1752, displayWidth: 2136, displayHeight: 1776,
     alt: 'Dimensioned architectural section through a multilevel residence, showing rooms, materials, planting and floor levels.' },
-  { id: 'exploded-axonometric', x: 4410, y: 2184, width: 2013, height: 3559,
+  { id: 'exploded-axonometric', x: 4423, y: 2197, width: 1985, height: 3532, displayWidth: 2013, displayHeight: 3559,
     alt: 'Exploded axonometric architectural drawing separating the roof, pergola and three residential floor plates.' },
 ];
 
@@ -16,9 +16,10 @@ const escapeAttribute = value => String(value).replaceAll('&', '&amp;').replaceA
 
 function regionMarkup(region, assetUrl) {
   const { id, x, y, width, height, alt, displayWidth = width, displayHeight = height } = region;
-  return `<button type="button" class="play-collages__region play-collages__region--${id} gallery-trigger" data-gallery="collages" data-crop="${x},${y},${width},${height},${SOURCE.width},${SOURCE.height}" aria-haspopup="dialog" aria-controls="gallery-modal" aria-label="Open artwork: ${alt}" style="aspect-ratio:${displayWidth}/${displayHeight}">
+  const html = `<button type="button" class="play-collages__region play-collages__region--${id} gallery-trigger" data-gallery="collages" data-crop="${x},${y},${width},${height},${SOURCE.width},${SOURCE.height}" aria-haspopup="dialog" aria-controls="gallery-modal" aria-label="Open artwork: ${alt}" style="aspect-ratio:${displayWidth}/${displayHeight}">
     <img src="${escapeAttribute(assetUrl)}" alt="${alt}" width="4200" height="3764" loading="lazy" decoding="async" style="width:${SOURCE.width / width * 100}%;height:${SOURCE.height / height * 100}%;left:${-x / width * 100}%;top:${-y / height * 100}%">
   </button>`;
+  return id === 'annotated-section' ? `<div class="gallery-shadow">${html}</div>` : html;
 }
 
 export function renderCollagesArtwork(assetUrl = './assets/play-collages.webp') {

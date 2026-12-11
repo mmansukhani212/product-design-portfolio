@@ -100,4 +100,7 @@
 @media(max-width:599px){.gallery-modal{padding:52px 12px 56px}.gallery-image-frame{width:min(calc(100vw - 48px),calc((100svh - 132px) * var(--gallery-ratio)))}.gallery-previous,.gallery-next{width:36px;height:36px;top:auto;bottom:8px;box-shadow:0 2px 10px #192a4318}}
 
 /* Clip at the artwork edge rather than the source board’s white margin. */
-.play-collages__region--annotated-section{clip-path:inset(0 round 17px)}
+.play-collages__region--annotated-section,.play-collages__region--technical-section,.play-collages__region--exploded-axonometric{clip-path:inset(0 round 17px)}
+
+.gallery-shadow,.gallery-image-frame--shadow{border-radius:17px;box-shadow:0 3px 10px rgb(25 42 67 / .09),0 1px 3px rgb(25 42 67 / .04)}
+.gallery-shadow{width:100%;min-width:0;flex:none}

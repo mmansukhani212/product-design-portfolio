@@ -113,6 +113,7 @@ function showArtwork(index) {
   const [x, y, width, height, sheetWidth, sheetHeight] = trigger.dataset.crop.split(',').map(Number);
   const bounds = trigger.getBoundingClientRect();
   galleryFrame.style.setProperty('--gallery-ratio', bounds.width / bounds.height);
+  galleryFrame.classList.toggle('gallery-image-frame--shadow', !!trigger.closest('.gallery-shadow'));
   galleryImage.alt = source.alt;
   galleryImage.src = source.currentSrc || source.src;
   Object.assign(galleryImage.style, {
