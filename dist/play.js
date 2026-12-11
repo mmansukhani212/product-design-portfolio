@@ -98,3 +98,55 @@ playDialog.addEventListener('click', event => {
 playDialog.addEventListener('close', () => {
   if (!playDialog.open && activeProject) restorePage();
 });
+
+const galleryDialog = document.querySelector('#gallery-modal');
+const galleryFrame = galleryDialog.querySelector('.gallery-image-frame');
+const galleryImage = galleryDialog.querySelector('.gallery-full-image');
+let galleryItems = [];
+let galleryIndex = 0;
+let galleryTrigger = null;
+
+function showArtwork(index) {
+  galleryIndex = (index + galleryItems.length) % galleryItems.length;
+  const trigger = galleryItems[galleryIndex];
+  const source = trigger.querySelector('img');
+  const [x, y, width, height, sheetWidth, sheetHeight] = trigger.dataset.crop.split(',').map(Number);
+  const bounds = trigger.getBoundingClientRect();
+  galleryFrame.style.setProperty('--gallery-ratio', bounds.width / bounds.height);
+  galleryImage.alt = source.alt;
+  galleryImage.src = source.currentSrc || source.src;
+  Object.assign(galleryImage.style, {
+    width: `${sheetWidth / width * 100}%`, height: `${sheetHeight / height * 100}%`,
+    left: `${-x / width * 100}%`, top: `${-y / height * 100}%`
+  });
+  galleryDialog.querySelector('.gallery-status').textContent = `Image ${galleryIndex + 1} of ${galleryItems.length}. ${source.alt}`;
+}
+
+document.querySelectorAll('[data-gallery]').forEach(trigger => {
+  trigger.addEventListener('click', () => {
+    galleryTrigger = trigger;
+    galleryItems = [...document.querySelectorAll('[data-gallery]')].filter(item => item.dataset.gallery === trigger.dataset.gallery);
+    showArtwork(galleryItems.indexOf(trigger));
+    document.body.classList.add('play-modal-open');
+    galleryDialog.showModal();
+  });
+});
+galleryDialog.querySelector('.gallery-close').addEventListener('click', () => galleryDialog.close());
+galleryDialog.querySelector('.gallery-previous').addEventListener('click', () => showArtwork(galleryIndex - 1));
+galleryDialog.querySelector('.gallery-next').addEventListener('click', () => showArtwork(galleryIndex + 1));
+galleryDialog.addEventListener('keydown', event => {
+  if (event.key === 'ArrowLeft' || event.key === 'ArrowRight') {
+    event.preventDefault();
+    showArtwork(galleryIndex + (event.key === 'ArrowRight' ? 1 : -1));
+  }
+});
+galleryDialog.addEventListener('click', event => {
+  if (event.target !== galleryDialog) return;
+  const bounds = galleryDialog.getBoundingClientRect();
+  if (event.clientX < bounds.left || event.clientX > bounds.right || event.clientY < bounds.top || event.clientY > bounds.bottom) galleryDialog.close();
+});
+galleryDialog.addEventListener('close', () => {
+  document.body.classList.remove('play-modal-open');
+  galleryImage.removeAttribute('src');
+  galleryTrigger?.focus({preventScroll:true});
+});

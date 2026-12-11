@@ -1,0 +1,5 @@
+.renders-collage{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;width:100%;max-width:1160px;margin-inline:auto}
+.renders-collage__frame{position:relative;aspect-ratio:16/9;overflow:hidden;margin:0;background:#fff;clip-path:inset(.5px)}
+.renders-collage__image{position:absolute;display:block;max-width:none!important;height:auto!important;width:var(--render-sheet-width)!important;left:var(--render-sheet-left);top:var(--render-sheet-top);margin:0}
+@media(max-width:767px){.renders-collage{gap:18px}}
+@media(max-width:599px){.renders-collage{grid-template-columns:minmax(0,1fr)}}
