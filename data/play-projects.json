@@ -1,0 +1,50 @@
+[
+  {
+    "id": "page-keeper",
+    "name": "Page Keeper",
+    "category": "Interactive Digital Bookmark Design",
+    "card": "page-keeper-card.jpg",
+    "cardWidth": 1280,
+    "cardHeight": 720,
+    "poster": "page-keeper-poster.jpg",
+    "animation": "page-keeper.gif",
+    "animationWidth": 1280,
+    "animationHeight": 720,
+    "description": "A miniature library that turns keeping your place into a playful interaction. Open a book, choose a paper colour and pattern, add a personal stamp, then tuck the bookmark into the page.",
+    "detail": "The bookmark stays with the book, ready to bring you back to your saved page.",
+    "alt": "Page Keeper opening the All shelf, creating Moss, Butter, and Blue bookmark styles, and tucking the final bookmark into The Blue Hour.",
+    "video": "page-keeper.mp4"
+  },
+  {
+    "id": "gate-flip",
+    "name": "Gate Flip",
+    "category": "Apple Live Activity Notification Redesign",
+    "card": "gate-flip-card.png",
+    "cardWidth": 1194,
+    "cardHeight": 582,
+    "poster": "gate-flip-card.png",
+    "animation": "gate-flip.gif",
+    "animationWidth": 1194,
+    "animationHeight": 582,
+    "description": "An iPhone Live Activity concept that makes a gate change hard to miss. A departure-board-inspired flip reveals the new gate while keeping the previous gate visible for context.",
+    "detail": "A focused motion study in making time-sensitive travel information easier to notice and understand.",
+    "alt": "Gate Flip Live Activity concept changing arrival gate 19 to 21, with the previous gate retained below.",
+    "video": "gate-flip.mp4"
+  },
+  {
+    "id": "chrome-bookmarks",
+    "name": "Chrome Bookmarks",
+    "category": "User Experience Workflow Redesign",
+    "card": "chrome-bookmarks-peach-card.jpg",
+    "cardWidth": 1360,
+    "cardHeight": 958,
+    "poster": "chrome-bookmarks-peach-poster.jpg",
+    "animation": "chrome-bookmarks.gif",
+    "animationWidth": 1360,
+    "animationHeight": 958,
+    "description": "A rethink of the small moment when you save a page. Browse existing nested folders or type a path to create a destination directly in the bookmark popup.",
+    "detail": "A destination preview makes the hierarchy clear, then confirms where the bookmark was saved.",
+    "alt": "Chrome Bookmarks browsing existing folders, reviewing a suggested path, then creating and saving Weekend escape and Sunset spots as new folders.",
+    "video": "chrome-bookmarks-peach.mp4"
+  }
+]
