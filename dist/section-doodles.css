@@ -1,0 +1,12 @@
+.doodle-heading{display:flex;align-items:center;gap:12px}
+.doodle-heading .doodle-title-text{min-width:0}
+.doodle-heading .section-doodle{display:inline-flex;width:42px;height:42px;flex:0 0 42px;align-items:center;justify-content:center;line-height:0;vertical-align:middle}
+.doodle-heading .section-doodle canvas{display:block;width:100%;height:100%;transition:transform 250ms cubic-bezier(.23,1,.32,1);transform:rotate(-5deg)}
+.about-hero .doodle-heading .section-doodle{width:50px;height:50px;flex-basis:50px}
+.play-intro .doodle-heading{gap:12px}
+.play-intro .doodle-heading .section-doodle{width:42px;height:42px;flex-basis:42px}
+.doodle-heading .section-doodle.is-arriving{animation:doodle-title-arrive 550ms cubic-bezier(.23,1,.32,1) both}
+@keyframes doodle-title-arrive{from{opacity:0;transform:translateX(14px) rotate(9deg)}to{opacity:1;transform:translateX(0) rotate(0)}}
+@media(hover:hover) and (pointer:fine){.doodle-heading:hover .section-doodle canvas{transform:rotate(5deg) translateY(-2px)}}
+@media(max-width:767px){.doodle-heading{gap:8px}.doodle-heading .section-doodle{width:34px;height:34px;flex-basis:34px}.about-hero .doodle-heading .section-doodle{width:39px;height:39px;flex-basis:39px}.play-intro .doodle-heading{white-space:normal}.play-intro .doodle-heading .section-doodle{width:36px;height:36px;flex-basis:36px}}
+@media(prefers-reduced-motion:reduce){.doodle-heading .section-doodle.is-arriving{animation:none}.doodle-heading .section-doodle canvas{transition:none;transform:none}.doodle-heading:hover .section-doodle canvas{transform:none}}
