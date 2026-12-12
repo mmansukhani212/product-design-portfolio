@@ -4,11 +4,8 @@
   "linkedin": "https://www.linkedin.com/in/monisha-mansukhani-8632b6199/",
   "resume": "/assets/monisha-mansukhani-resume.pdf?v=2026-11-18-96cb30f438",
   "hero": {
-    "headline": "Hi, I'm Monisha, a Product Designer in NYC.",
-    "value": "I make the complex feel simple with",
-    "focus": "product strategy, UX & tech.",
-    "experience": "4+ years",
-    "domains": "in enterprise SaaS, AI tools & consumer products."
+    "headline": "Hi, I'm Monisha! NYC-based Product Designer making complex things feel simple",
+    "summary": "4+ years working at the intersection of product strategy, UX and visual design across enterprise SaaS, AI-powered tools and consumer products."
   },
   "projects": [
     {
