@@ -7,18 +7,10 @@ const drawings = {
   book: `<g transform="translate(3 3) rotate(-5 45 45)"><path d="M12 19q18-5 35 4 15-8 31-2v47q-17-5-31 3-17-9-35-4Z" fill="#edf3fc"/><path d="M47 24v46M19 32l17 2m-17 6 17 2m-17 6 17 2m-17 6 17 2m19-24 14-2m-14 10 14-2m-14 10 14-2m-14 10 14-2"/><path d="M65 18v13l5-3 5 3V19" fill="#fff"/></g>`,
   beach: `<path d="M33 27a13 13 0 0 1 26 0M28 29h37M22 27h5m0-16 4 4m15-15v6m19 5-4 4m9 12h-5M9 43c13-9 22 9 36 0s20 9 35 0M9 53c13-9 22 9 36 0s20 9 35 0M9 63c13-9 22 9 36 0s20 9 35 0"/>`
 };
-const descriptions = {
-  ruler: ['Architecture', 'An architect’s perspective, carried into product design.'],
-  mountain: ['Hiking', 'Hiking. Taking the scenic route.'],
-  tennis: ['Tennis', 'Tennis. A little time on the court.'],
-  camera: ['Photography', 'Photography. Always looking a little closer.'],
-  piano: ['Piano', 'A little piano break, away from the screen.'],
-  book: ['Reading', 'Reading. One more chapter, one more perspective.'],
-  beach: ['The beach', 'A quick beach escape. A little space to reset.']
-};
+const labels = {ruler:'Architecture', mountain:'Hiking', tennis:'Tennis', camera:'Photography', piano:'Piano', book:'Reading', beach:'The beach'};
 export default function landingDoodles(e) {
   return Object.entries(drawings).map(([kind, drawing]) => {
-    const [label, note] = descriptions[kind];
-    return `<button class="landing-doodle doodle-${kind}" type="button" aria-label="${e(label)}" aria-pressed="false" data-note="${e(note)}"><span class="doodle-entrance"><span class="doodle-float"><svg viewBox="0 0 90 90" fill="none" stroke="#456aa0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${drawing}</svg></span></span></button>`;
+    const label = labels[kind];
+    return `<button class="landing-doodle doodle-${kind}" type="button" aria-label="${e(label)}" aria-pressed="false"><span class="doodle-entrance"><span class="doodle-float"><svg viewBox="0 0 90 90" fill="none" stroke="#456aa0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${drawing}</svg></span></span></button>`;
   }).join('');
 }
