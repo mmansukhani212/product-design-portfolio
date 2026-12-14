@@ -196,8 +196,8 @@ export default function render(ctx) {
     ${section({
       id: 'block-party-reflection', title: 'Two lessons I’ll take forward.',
       body: `<div class="bp-reflections">
-        <div><h3>Understanding why users disengage is as important as understanding what they need.</h3><p>This project taught me to look beyond surface-level usability challenges and understand the motivations behind user behavior. Through research, I realized that limited civic participation wasn't simply an accessibility problem, but also one of awareness, trust, and perceived impact. This reinforced the importance of uncovering the root causes of disengagement before designing solutions.</p></div>
-        <div><h3>Giving users creative freedom requires thoughtful constraints.</h3><p>Designing the visual planning sandbox challenged me to balance creative freedom with usability. By introducing predefined design elements, I explored how thoughtful constraints could make complex urban planning concepts approachable to people without technical expertise. I learned that empowering users isn't always about offering more options, but making meaningful participation easier.</p></div>
+        <div><h3>Understanding why users disengage is as important as understanding what they need.</h3><p>Research showed that awareness, trust, and perceived impact shape participation as much as access. Understanding those barriers helped me address why residents disengage.</p></div>
+        <div><h3>Giving users creative freedom requires thoughtful constraints.</h3><p>Predefined elements made urban planning approachable without removing creative freedom. I learned that meaningful choices matter more than offering every option.</p></div>
       </div>`,
     })}
 
